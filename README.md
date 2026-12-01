@@ -24,11 +24,11 @@
   <img src="https://skillicons.dev/icons?i=c,cs,cpp,ts,js,java,py,powershell,bash,html,css,dotnet,vue,vite,react,astro,spring,p5js,arduino,git,github,githubactions,sqlite,ps&theme=dark&perline=12" alt="My Skills" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=markusharnusek&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=c4c4c4" alt="Top languages" />
-</p>
+</p> -->
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/projects-small.svg" /><img src="assets/projects.svg" width="100%" alt="Projects" /></picture></p>
+<!-- <p><picture><source media="(max-width: 600px)" srcset="assets/projects-small.svg" /><img src="assets/projects.svg" width="100%" alt="Projects" /></picture></p>
 
 <h3 align="center">GoalFinder: basketball for blind and visually impaired players</h3>
 
@@ -53,7 +53,7 @@
 <p align="center">
   <a href="https://github.com/markusharnusek/Palette-Picker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=markusharnusek&repo=Palette-Picker&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=c4c4c4&icon_color=7cc0f5" alt="Palette-Picker" /></a>
   <a href="https://github.com/markusharnusek/WinWid"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=markusharnusek&repo=WinWid&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=c4c4c4&icon_color=7cc0f5" alt="WinWid" /></a>
-</p>
+</p> -->
 
 <!-- <p><picture><source media="(max-width: 600px)" srcset="assets/activity-small.svg" /><img src="assets/activity.svg" width="100%" alt="Activity" /></picture></p>
 
