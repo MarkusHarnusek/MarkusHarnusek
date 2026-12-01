@@ -55,11 +55,11 @@
   <a href="https://github.com/markusharnusek/WinWid"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=markusharnusek&repo=WinWid&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=c4c4c4&icon_color=7cc0f5" alt="WinWid" /></a>
 </p> -->
 
-<!-- <p><picture><source media="(max-width: 600px)" srcset="assets/activity-small.svg" /><img src="assets/activity.svg" width="100%" alt="Activity" /></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/activity-small.svg" /><img src="assets/activity.svg" width="100%" alt="Activity" /></picture></p>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=markusharnusek&hide_border=true&bg_color=0d1117&color=c4c4c4&title_color=e6e6e6&line=e6e6e6&point=e6e6e6" alt="Contribution graph" />
-</p> -->
+</p>
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/contact-small.svg" /><img src="assets/contact.svg" width="100%" alt="Contact" /></picture></p>
 
