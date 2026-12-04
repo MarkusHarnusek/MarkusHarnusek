@@ -24,11 +24,11 @@
   <img src="https://skillicons.dev/icons?i=c,cs,cpp,ts,js,java,py,powershell,bash,html,css,dotnet,vue,vite,react,astro,spring,p5js,arduino,git,github,githubactions,sqlite,ps&theme=dark&perline=12" alt="My Skills" />
 </p>
 
-<<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=markusharnusek&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=c4c4c4" alt="Top languages" />
-</p>
+</p> -->
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/projects-small.svg" /><img src="assets/projects.svg" width="100%" alt="Projects" /></picture></p>
+<!-- <p><picture><source media="(max-width: 600px)" srcset="assets/projects-small.svg" /><img src="assets/projects.svg" width="100%" alt="Projects" /></picture></p>
 
 <h3 align="center">GoalFinder: basketball for blind and visually impaired players</h3>
 
@@ -59,7 +59,7 @@
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=markusharnusek&hide_border=true&bg_color=0d1117&color=c4c4c4&title_color=e6e6e6&line=e6e6e6&point=e6e6e6" alt="Contribution graph" />
-</p>
+</p> -->
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/contact-small.svg" /><img src="assets/contact.svg" width="100%" alt="Contact" /></picture></p>
 
